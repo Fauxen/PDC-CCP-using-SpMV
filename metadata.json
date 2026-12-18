@@ -1,0 +1,6 @@
+{
+  "name": "Drive Directory Explorer",
+  "description": "Securely connect Google Drive to browse, search, and inspect files and folders in any specific directory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
